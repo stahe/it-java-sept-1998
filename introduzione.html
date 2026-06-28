@@ -18,7 +18,7 @@
         <link rel="prev" href="index.html">
       
       
-        <link rel="next" href="-le-basi-del-linguaggio-java.html">
+        <link rel="next" href="nozioni-di-base-sul-linguaggio-java.html">
       
       
         
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -283,7 +285,7 @@
   <span class="md-ellipsis">
     
   
-    Benvenuto
+    Benvenuti
   
 
     
@@ -340,14 +342,14 @@
   
   
     <li class="md-nav__item">
-      <a href="-le-basi-del-linguaggio-java.html" class="md-nav__link">
+      <a href="nozioni-di-base-sul-linguaggio-java.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    2.  Le basi del linguaggio Java
+    2. Nozioni di base sul linguaggio Java
   
 
     
@@ -394,14 +396,14 @@
   
   
     <li class="md-nav__item">
-      <a href="classi-di-uso-comune-in-java-.html" class="md-nav__link">
+      <a href="classi-di-uso-comune.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Classi di uso comune in Java 
+    4. Classi di uso comune
   
 
     
@@ -421,14 +423,14 @@
   
   
     <li class="md-nav__item">
-      <a href="interfacce-grafiche-utente.html" class="md-nav__link">
+      <a href="interfacce-grafiche.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    5. Interfacce grafiche utente
+    5. Interfacce grafiche
   
 
     
@@ -448,14 +450,14 @@
   
   
     <li class="md-nav__item">
-      <a href="gestione-di-database-con-lapi-jdbc.html" class="md-nav__link">
+      <a href="gestione-dei-database-con-api-jdbc.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    6. Gestione di database con l'API JDBC
+    6. Gestione dei database con API JDBC
   
 
     
@@ -475,14 +477,14 @@
   
   
     <li class="md-nav__item">
-      <a href="----thread-.html" class="md-nav__link">
+      <a href="----i-thread-di-esecuzione.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    7.     Thread 
+    7.     I thread di esecuzione
   
 
     
@@ -556,14 +558,14 @@
   
   
     <li class="md-nav__item">
-      <a href="creazione-di-applicazioni-distribuite-corba.html" class="md-nav__link">
+      <a href="realizzazione-di-applicazioni-distribuite-corba.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    10. Creazione di applicazioni distribuite CORBA
+    10. Realizzazione di applicazioni distribuite CORBA
   
 
     
@@ -594,27 +596,27 @@
 
 
 <h1 id="1-introduzione">1. <span style="color: #365f91">Introduzione</span></h1>
-<p>Il PDF di questo documento è disponibile |<a href="https://1drv.ms/b/c/f53a919f43d27eb5/IQDNuHyQsXA8TYqqihaQ4UdgAel2FZIlZHJjRQLUErCJ9Jg?e=rZgOOV">QUI</a>|.</p>
-<p>Questo documento è una risorsa didattica: non costituisce un corso completo. Per approfondire l&#x27;argomento è necessaria l&#x27;assistenza di un docente.</p>
-<p>Tuttavia, gli studenti troveranno qui una grande quantità di informazioni che consentiranno loro di lavorare in modo autonomo per la maggior parte del tempo.</p>
+<p>Il codice PDF di questo documento è disponibile |<a href="https://1drv.ms/b/c/f53a919f43d27eb5/IQDNuHyQsXA8TYqqihaQ4UdgAel2FZIlZHJjRQLUErCJ9Jg?e=TjwWmE">QUI</a>|.</p>
+<p>Questo documento è un supporto didattico: non è un corso completo. Per approfondimenti è necessario l’aiuto di un docente.</p>
+<p>Lo studente vi troverà tuttavia una grande quantità di informazioni che gli consentiranno, nella maggior parte dei casi, di lavorare in autonomia.</p>
 <p>Esistono ottimi libri su Java. Tra questi:</p>
 <ol>
-<li>Programming in Java di Claude Delannoy, edito da Eyrolles</li>
+<li>Programmare in Java di Claude Delannoy, edito da Eyrolles</li>
 </ol>
 <ol start="2">
-  <li>Java Client-Server di Cédric Nicolas, Christophe Avare e Frédéric Najman, edito da Eyrolles.
+  <li>«Java client-server» di Cédric Nicolas, Christophe Avare e Frédéric Najman, edito da Eyrolles.
   </li>
 </ol>
 
-<p>Il primo libro è un&#x27;ottima introduzione didattica al linguaggio Java. Una volta acquisita padronanza dei contenuti, è possibile passare al secondo libro, che tratta aspetti più avanzati di Java (JavaBeans, JDBC, CORBA/RMI). Offre un&#x27;interessante prospettiva industriale su Java. Per approfondire Java in vari ambiti, è possibile consultare la collana &quot;Java Series&quot; di O&#x27;Reilly. Per un uso professionale di Java all&#x27;interno di una piattaforma J2EE, potete leggere:</p>
+<p>Il primo libro è un’ottima opera introduttiva e didattica al linguaggio Java. Una volta acquisito il suo contenuto, si potrà passare al secondo volume, che presenta aspetti più avanzati di Java (Java Beans, JDBC, Corba/Rmi). Esso offre un’interessante prospettiva industriale su Java. Per approfondire Java in diversi ambiti, è possibile fare riferimento alla collana “Java series” di O’Reilly. Per un utilizzo professionale di Java all’interno di una piattaforma J2EE si può leggere:</p>
 <ol>
-  <li>J2EE Programming, pubblicato da Wrox e distribuito da Eyrolles.
+  <li>Programmazione j2EE, edito da Wrox e distribuito da Eyrolles.
   </li>
 </ol>
 
-<p>Serge Tahé, settembre 1998, giugno 2002</p>
-<p><strong><mark style="background-color: #ffff00">Avviso</mark></strong>: al momento della stesura di questo corso, l’autore non aveva familiarità con le convenzioni di codifica di Java, un linguaggio relativamente nuovo nel 1998. Inoltre, non disponeva di un IDE in grado di segnalare le violazioni delle convenzioni di denominazione di Java. Pertanto, i nomi delle classi e delle interfacce dovrebbero iniziare tutti con una lettera maiuscola. Questa regola non è stata seguita nel presente documento. Sotto molti aspetti, questo corso è ormai obsoleto. Infatti, le tecnologie presentate — RMI, CORBA, Swing e Applets — non sono più in uso e l&#x27;IDE JBuilder non esiste più. Anziché riscrivere questo corso, ne ho redatto uno nuovo nel 2015: [<a href="https://stahe.github.io/it-java-spring-dec-2015/"><u><span style="color: #0563c1">Introduzione al linguaggio Java e all&#x27;ecosistema Spring attraverso un caso di studio (2015)</span></u></a>], che attinge ad alcuni capitoli di questo documento. Si raccomanda pertanto di utilizzare il corso più recente e di fare riferimento a questo solo quando viene menzionato.</p>
-<p>Serge Tahé, febbraio 2026</p>
+<p><strong>Serge Tahé</strong>, settembre 1998, giugno 2002</p>
+<p><strong><mark style="background-color: #ffff00">Avvertenza</mark></strong>: al momento della stesura di questo corso, l’autore non conosceva bene le regole di scrittura del codice Java, linguaggio ancora recente nel 1998. Non disponeva inoltre di IDE per segnalargli eventuali violazioni delle regole di denominazione del linguaggio Java. Pertanto, i nomi delle classi e delle interfacce dovrebbero tutti iniziare con una maiuscola. Questa regola non è stata rispettata nel presente documento. Sotto molti aspetti questo corso è ormai obsoleto. Infatti, le tecnologie presentate — RMI, CORBA, Swing, Applets — non sono più in voga, e IDE JBuilder non esiste più. Anziché riscrivere questo corso, ne ho redatto uno nuovo nel 2015: [Introduction au langage Java et à l&#x27;écosystème Spring au travers d&#x27;une étude de cas (2015)], che si basa su alcuni capitoli del presente documento. Si consiglia quindi di utilizzare quest’ultimo corso e di fare riferimento a questo documento solo quando vi si fa menzione.</p>
+<p><strong>Serge Tahé</strong>, febbraio 2026</p>
 
 
 
